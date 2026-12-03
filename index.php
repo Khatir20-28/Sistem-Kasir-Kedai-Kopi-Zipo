@@ -4,7 +4,7 @@ require_once 'Service.php';
 require_once 'Database.php';
 
 // GANTI DENGAN URL FIREBASE REALTIME DATABASE KELOMPOKMU
-$firebaseUrl = "https://firebasedatabase.app";
+$firebaseUrl = "https://kasir-kedai-kopi-default-rtdb.asia-southeast1.firebasedatabase.app";
 $storage = new FirebaseStorage($firebaseUrl);
 
 $struk = null;
